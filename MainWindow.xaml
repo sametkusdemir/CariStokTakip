@@ -1,0 +1,28 @@
+<Window x:Class="CariStokTakip.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cari Hesap + Stok Takip" Height="780" Width="1280"
+        MinHeight="680" MinWidth="1000" WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Canvas}">
+    <DockPanel>
+        <Border DockPanel.Dock="Left" Width="220" Background="#172B4D">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="14">
+                    <TextBlock Text="CARİ &amp; STOK" Foreground="White" FontSize="21" FontWeight="Bold" Margin="12,15,8,3"/>
+                    <TextBlock Text="İşletme yönetimi" Foreground="#AAB9D1" Margin="13,0,8,26"/>
+                    <Button x:Name="NavHome" Content="Ana sayfa" Click="Home_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavCustomers" Content="Müşteriler" Click="Customers_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavSales" Content="Satışlar" Click="Sales_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavProducts" Content="Ürünler / stok" Click="Products_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavInstallments" Content="Vadeli ödemeler" Click="Installments_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavDocuments" Content="Evraklar" Click="Documents_Click" Style="{StaticResource NavButton}"/>
+                    <Button x:Name="NavReports" Content="Raporlar" Click="Reports_Click" Style="{StaticResource NavButton}"/>
+                    <Separator Margin="5,16" Background="#405477"/>
+                    <Button Content="Tüm verileri yedekle" Click="Backup_Click" HorizontalContentAlignment="Left" Background="#263D62"/>
+                    <Button Content="Çıkış yap" Click="Logout_Click" HorizontalContentAlignment="Left" Background="Transparent"/>
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+        <Frame x:Name="ContentFrame" NavigationUIVisibility="Hidden" Background="{StaticResource Canvas}"/>
+    </DockPanel>
+</Window>

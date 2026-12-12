@@ -1,0 +1,49 @@
+<Window x:Class="CariStokTakip.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cari Hesap + Stok Takip — Giriş"
+        Height="560" Width="480" MinHeight="560" MinWidth="480"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        Background="{StaticResource Canvas}">
+    <Grid>
+        <Border Margin="28" Padding="34" Background="White"
+                BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="18">
+            <Border.Effect>
+                <DropShadowEffect Color="#172B4D" BlurRadius="24" ShadowDepth="4" Opacity="0.12"/>
+            </Border.Effect>
+            <StackPanel VerticalAlignment="Center">
+                <Border Width="66" Height="66" CornerRadius="18" Background="{StaticResource Accent}"
+                        HorizontalAlignment="Left" Margin="0,0,0,22">
+                    <TextBlock Text="CS" Foreground="White" FontSize="23" FontWeight="Bold"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                </Border>
+
+                <TextBlock Text="Cari Hesap + Stok Takip" FontSize="25" FontWeight="Bold"
+                           Foreground="{StaticResource Ink}" Margin="0,0,0,5"/>
+                <TextBlock Text="İşletme kayıtlarınıza güvenli şekilde erişin."
+                           FontSize="14" Foreground="{StaticResource Muted}" Margin="0,0,0,28"/>
+
+                <TextBlock Text="Giriş şifresi" FontWeight="SemiBold" Foreground="{StaticResource Ink}"
+                           Margin="1,0,0,7"/>
+                <Border Background="#FFFFFF" BorderBrush="{StaticResource Line}" BorderThickness="1"
+                        CornerRadius="9" Padding="10,2" Height="48">
+                    <PasswordBox x:Name="PasswordInput" BorderThickness="0" Background="Transparent"
+                                 Padding="4,8" FontSize="16" VerticalContentAlignment="Center"
+                                 KeyDown="PasswordInput_KeyDown" PasswordChanged="PasswordInput_PasswordChanged"/>
+                </Border>
+
+                <Border x:Name="ErrorPanel" Background="#FFF1F0" BorderBrush="#FFD3CF"
+                        BorderThickness="1" CornerRadius="8" Padding="10,8" Margin="0,12,0,0"
+                        Visibility="Collapsed">
+                    <TextBlock x:Name="ErrorText" Foreground="{StaticResource Danger}" TextWrapping="Wrap"/>
+                </Border>
+
+                <Button Content="Giriş yap" Click="Login_Click" IsDefault="True"
+                        Height="46" Margin="0,22,0,0" FontSize="15"/>
+                <TextBlock Text="Cari ve stok işlemleri tek ekranda."
+                           Foreground="{StaticResource Muted}" FontSize="12"
+                           HorizontalAlignment="Center" Margin="0,23,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
